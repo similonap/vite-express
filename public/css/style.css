@@ -1,0 +1,34 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.counter button {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f0f0f0;
+}
+
+.counter button:hover {
+    background: #ddd;
+}
+
+#count {
+    font-size: 3rem;
+    min-width: 4rem;
+    text-align: center;
+}
